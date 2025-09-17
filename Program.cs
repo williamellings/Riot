@@ -4,15 +4,18 @@
     {
         static void Main(string[] args)
         {
-            // Skapar ett nytt objekt av klassen Riotaccount
+            // Skapar ett nytt objekt av klassen Riotaccount,Admin pch moderator
+            //alla har metoder "YouareBanned" 
             Riotaccount acc = new Riotaccount();
+            acc.YouareBanned();
 
-            // Sätter attributen (egenskaperna) för objektet
-            acc.Riotname = "Noedus";
-            acc.Riotpoints = 1300;
 
-            // Anropar en metod som skriver ut info om kontot
-            acc.Run();
+            Admin vip = new Admin();
+            vip.YouareBanned();
+            
+
+            Moderator mod = new Moderator();  
+            mod.YouareBanned();
         }
     }
 }
