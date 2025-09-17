@@ -5,14 +5,17 @@
         static void Main(string[] args)
         {
             // Skapar ett nytt objekt av klassen Riotaccount
-            Riotaccount acc = new Riotaccount();
+            Riotaccount acc = new Riotaccount(1337, "William");
+            Console.WriteLine($"Gibbaren heter {acc.Riotname}, Han har tillgång till {acc.Riotpoints}");
 
-            // Sätter attributen (egenskaperna) för objektet
-            acc.Riotname = "Noedus";
-            acc.Riotpoints = 1300;
+            //attributer
+            acc.Riotname = "Wille";
+            acc.Riotpoints = 100000;
+            
+            //metod 
+            Console.WriteLine($"{acc.Riotname},  {acc.Riotpoints}");
 
-            // Anropar en metod som skriver ut info om kontot
-            acc.Run();
+           
         }
     }
 }
